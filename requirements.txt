@@ -1,0 +1,4 @@
+# requirements.txt
+crcmod>=1.7
+reedsolo>=1.7
+PyQt5>=5.15

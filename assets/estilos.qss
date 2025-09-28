@@ -1,0 +1,73 @@
+/* Fondo general */
+QWidget {
+    background-color: #1e1e2f;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+}
+
+/* Título principal */
+QLabel#tituloLabel {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0ea5e9;
+}
+
+/* Botones generales */
+QPushButton {
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+QPushButton:hover {
+    background-color: #38bdf8;
+}
+
+/* Botón volver específico */
+QPushButton#volverBtn {
+    background-color: #4ade80;
+    color: black;
+    font-weight: bold;
+}
+
+QPushButton#volverBtn:hover {
+    background-color: #22c55e;
+}
+
+/* QLineEdit (entradas) */
+QLineEdit {
+    background-color: #2a2a3d;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+/* QTableWidget */
+QTableWidget {
+    background-color: #2a2a3d;
+    color: #ffffff;
+    gridline-color: #444;
+    border: 1px solid #444;
+}
+
+QHeaderView::section {
+    background-color: #0ea5e9;
+    color: white;
+    font-weight: bold;
+    padding: 4px;
+    border: none;
+}
+
+QTableWidget::item {
+    padding: 4px;
+}
+
+/* Mensajes emergentes */
+QMessageBox {
+    background-color: #2a2a3d;
+    color: white;
+}

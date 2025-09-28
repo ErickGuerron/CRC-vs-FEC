@@ -1,0 +1,106 @@
+QWidget {
+    background-color: #1e1e2f;
+    color: #ffffff;
+    font-family: 'Segoe UI';
+    font-size: 14px;
+}
+
+QLabel#tituloLabel {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0ea5e9;
+}
+
+QPushButton {
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+}
+QPushButton:hover {
+    background-color: #38bdf8;
+}
+QPushButton#volverBtn {
+    background-color: #4ade80;
+    color: black;
+    font-weight: bold;
+}
+QPushButton#volverBtn:hover {
+    background-color: #22c55e;
+}
+
+QLineEdit {
+    background-color: #2a2a3d;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QTableWidget {
+    background-color: #2a2a3d;
+    color: #ffffff;
+    gridline-color: #444;
+    border: 1px solid #444;
+}
+
+QHeaderView::section {
+    background-color: #0ea5e9;
+    color: white;
+    font-weight: bold;
+    padding: 4px;
+    border: none;
+}
+QScrollBar:vertical {
+    border: none;
+    background: #1e1e2f;
+    width: 12px;
+    margin: 0px 0px 0px 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #0ea5e9;
+    min-height: 20px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #38bdf8;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+    background: none;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+/* Horizontal (opcional, si usas tablas anchas) */
+QScrollBar:horizontal {
+    border: none;
+    background: #1e1e2f;
+    height: 12px;
+    margin: 0px 0px 0px 0px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #0ea5e9;
+    min-width: 20px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #38bdf8;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0;
+    background: none;
+}
+
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal {
+    background: none;
+}
